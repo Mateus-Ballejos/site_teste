@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f1f1;
+  padding: 30px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: #fff;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: background 0.3s;
+}
+
+.dark .card {
+  background: #1e1e1e;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.15);
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
